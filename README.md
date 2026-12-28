@@ -1,7 +1,6 @@
-```markdown
 <div align="center">
 
-# CLARISSE O'REILLY
+# CLARISSE CAMPOS
 
 ### `Computer Engineering Student`
 
@@ -19,13 +18,6 @@
 
 ### `01 // ABOUT`
 
-```text
-USER: Clarisse
-ROLE: Computer Engineering Student
-ENVIRONMENT: Linux
-INTERESTS: Systems, Infrastructure, Networking
-```
-
 Currently exploring the foundations of computing, from operating systems
 and networking to automation and cloud infrastructure.
 
@@ -41,30 +33,22 @@ I enjoy understanding what's happening under the hood.
 
 ### `03 // TECHNOLOGIES`
 
-**Languages**
-- C
-- Python
-- Bash
-
-**Tools & Environment**
-- Linux
-- Git & GitHub
-- Docker
-- Terraform
-- AWS
+| Languages | Tools & Environment |
+|---|---|
+| C · Python · Bash | Linux · Git & GitHub · Docker · Terraform · AWS |
 
 ### `04 // PROJECTS`
 
 A collection of experiments, academic projects and personal explorations.
 
-- **infra-lab** — Linux, infrastructure and automation experiments.
-- **dieHoward** — Local text-to-speech and audio experimentation.
+- **[infra-lab](https://github.com/ClarisseCampos/infra-lab)** — Linux, infrastructure and automation experiments.
+- **[dieHoward](https://github.com/ClarisseCampos/dieHoward)** — Local text-to-speech and audio experimentation.
 - **College** — Academic projects and programming exercises.
 - **multimedia-toolkit** — Multimedia-related experiments.
 
 ### `05 // CONNECT`
 
-[GitHub](https://github.com/ClarisseCampos)
+[LinkedIn](https://www.linkedin.com/in/clarisse-campos-134093205)
 
 ---
 
@@ -80,4 +64,3 @@ A collection of experiments, academic projects and personal explorations.
 `© 2026 CLARISSE O'REILLY`
 
 </div>
-```
