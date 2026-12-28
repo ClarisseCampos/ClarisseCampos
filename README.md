@@ -53,6 +53,6 @@ I enjoy understanding what's happening under the hood.
 -----------------------------------------
 ```
 
-`© 2026 CLARISSE O'REILLY`
+`© 2026 CLARISSE CAMPOS`
 
 </div>
