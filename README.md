@@ -8,14 +8,7 @@
 
 </div>
 
-### `01 // ABOUT`
-
-Currently exploring the foundations of computing, from operating systems
-and networking to automation and cloud infrastructure.
-
-I enjoy understanding what's happening under the hood.
-
-### `02 // CURRENT INTERESTS`
+### `01 // CURRENT INTERESTS`
 
 - Linux & Systems Administration
 - Networking & Network Infrastructure
@@ -23,7 +16,7 @@ I enjoy understanding what's happening under the hood.
 - Cloud Computing
 - Programming & Problem Solving
 
-### `03 // STACK`
+### `02 // STACKS`
 
 <div align="center">
 
@@ -33,11 +26,6 @@ I enjoy understanding what's happening under the hood.
 ![GitHub stats](./profile/stats.svg)
 
 </div>
-
-
-### `04 // CONNECT`
-
-[LinkedIn](https://www.linkedin.com/in/clarisse-campos-134093205)
 
 <div align="center">
 
